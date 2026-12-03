@@ -1,59 +1,59 @@
 {
-  "contribs": 7252,
-  "commits": 3823,
-  "streak": 7,
-  "repos": 34,
+  "contribs": 7266,
+  "commits": 3832,
+  "streak": 8,
+  "repos": 39,
   "stars": 189,
   "followers": 17,
   "topLangs": [
     {
       "name": "Python",
-      "bytes": 23537200,
-      "repos": 24,
-      "share": 38.89
+      "bytes": 23681660,
+      "repos": 29,
+      "share": 41.2
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 51326008,
       "repos": 11,
-      "share": 38.88
+      "share": 37.36
     },
     {
       "name": "HTML",
       "bytes": 2679434,
       "repos": 9,
-      "share": 8.03
+      "share": 7.72
     },
     {
       "name": "TeX",
-      "bytes": 1500898,
+      "bytes": 1505664,
       "repos": 10,
-      "share": 6.34
+      "share": 6.1
     },
     {
       "name": "BibTeX Style",
       "bytes": 234759,
       "repos": 6,
-      "share": 1.94
+      "share": 1.87
     },
     {
       "name": "C++",
       "bytes": 348728,
       "repos": 2,
-      "share": 1.37
+      "share": 1.31
     },
     {
       "name": "JavaScript",
       "bytes": 156248,
       "repos": 4,
-      "share": 1.29
+      "share": 1.24
     },
     {
       "name": "TypeScript",
       "bytes": 145329,
       "repos": 3,
-      "share": 1.08
+      "share": 1.04
     }
   ],
-  "generated": "2026-12-02T04:38:45.853Z"
+  "generated": "2026-12-03T05:12:34.322Z"
 }
