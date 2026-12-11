@@ -29,11 +29,12 @@ that mainly wanted to know if it was on the exam. Still teaching, now MATH GR530
 
 Desk time: HSBC Global Markets in Hong Kong, plus Challenger Investment Management,
 Wellington Management and Ernst & Young in Sydney. At EY I was building multi-agent
-systems before it was consider cool. Now we have sub-agents!
+systems before it was considered cool. Now we have sub-agents!
 
 This year my team won the 15th IAQF Student Affiliate Competition, and a paper on
 CVaR-constrained RL got into ICAIF 2026. Right now I'm building a Fourier option pricer,
-mostly because pricing things with integrals never stops being satisfying.
+mostly because pricing things with integrals never stops being satisfying. Also working 
+on a few conference papers, here and there! Never miss an excuse to travel!
 
 Otherwise: on a mountain, or in the kitchen.
 
