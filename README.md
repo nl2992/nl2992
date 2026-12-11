@@ -29,7 +29,7 @@ that mainly wanted to know if it was on the exam. Still teaching, now MATH GR530
 
 Desk time: HSBC Global Markets in Hong Kong, plus Challenger Investment Management,
 Wellington Management and Ernst & Young in Sydney. At EY I was building multi-agent
-systems back when that was still filed under "data project" rather than AI.
+systems before it was consider cool. Now we have sub-agents!
 
 This year my team won the 15th IAQF Student Affiliate Competition, and a paper on
 CVaR-constrained RL got into ICAIF 2026. Right now I'm building a Fourier option pricer,
