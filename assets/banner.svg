@@ -28,13 +28,13 @@
     <tspan fill="#27c93f">➜</tspan>  <tspan fill="#56d4dd">~</tspan>  <tspan fill="#c9d1d9">whoami</tspan>
   </text>
   <text x="58" y="108" font-size="21" font-weight="700" fill="#e6edf3">nl2992</text>
-  <text x="58" y="130" font-size="12" fill="#6e7681">39 repos · 268 stars · 23 followers</text>
+  <text x="58" y="130" font-size="12" fill="#6e7681">39 repos · 272 stars · 23 followers</text>
 
   <!-- stats -->
   <text x="34" y="164" font-size="17">
     <tspan fill="#27c93f">➜</tspan>  <tspan fill="#56d4dd">~</tspan>  <tspan fill="#c9d1d9">gh-stats --since=1y</tspan>
   </text>
-  <text x="58" y="192" font-size="14" fill="#8b949e">9,007 contributions · 5,161 commits · 28-day streak</text>
+  <text x="58" y="192" font-size="14" fill="#8b949e">9,020 contributions · 5,163 commits · 28-day streak</text>
 
   <!-- stack -->
   <text x="34" y="224" font-size="17">
