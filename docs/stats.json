@@ -1,22 +1,22 @@
 {
-  "contribs": 8816,
-  "commits": 5042,
+  "contribs": 8861,
+  "commits": 5046,
   "streak": 27,
   "repos": 38,
-  "stars": 260,
+  "stars": 264,
   "followers": 23,
   "topLangs": [
     {
       "name": "Python",
-      "bytes": 28332169,
+      "bytes": 28353547,
       "repos": 27,
-      "share": 37.28
+      "share": 37.29
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 48115873,
       "repos": 12,
-      "share": 32.39
+      "share": 32.38
     },
     {
       "name": "HTML",
@@ -26,7 +26,7 @@
     },
     {
       "name": "TeX",
-      "bytes": 3304433,
+      "bytes": 3307986,
       "repos": 15,
       "share": 9.49
     },
@@ -55,5 +55,5 @@
       "share": 1.07
     }
   ],
-  "generated": "2026-12-21T20:18:35.977Z"
+  "generated": "2026-12-22T02:43:45.087Z"
 }
