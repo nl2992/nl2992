@@ -1,59 +1,59 @@
 {
-  "contribs": 10147,
-  "commits": 5548,
-  "streak": 33,
-  "repos": 39,
-  "stars": 291,
+  "contribs": 10150,
+  "commits": 3938,
+  "streak": 34,
+  "repos": 36,
+  "stars": 295,
   "followers": 25,
   "topLangs": [
     {
-      "name": "Python",
-      "bytes": 30300639,
-      "repos": 28,
-      "share": 36.99
+      "name": "Jupyter Notebook",
+      "bytes": 44670291,
+      "repos": 12,
+      "share": 36.48
     },
     {
-      "name": "Jupyter Notebook",
-      "bytes": 44674736,
-      "repos": 13,
+      "name": "Python",
+      "bytes": 15085699,
+      "repos": 25,
       "share": 30.6
     },
     {
       "name": "HTML",
-      "bytes": 10425831,
-      "repos": 14,
-      "share": 15.34
+      "bytes": 7777239,
+      "repos": 13,
+      "share": 15.84
     },
     {
       "name": "TeX",
-      "bytes": 3448710,
-      "repos": 16,
-      "share": 9.43
+      "bytes": 2710481,
+      "repos": 13,
+      "share": 9.35
     },
     {
       "name": "BibTeX Style",
-      "bytes": 411374,
-      "repos": 9,
-      "share": 2.44
-    },
-    {
-      "name": "Shell",
-      "bytes": 65216,
-      "repos": 15,
-      "share": 1.26
+      "bytes": 221701,
+      "repos": 6,
+      "share": 1.82
     },
     {
       "name": "C++",
       "bytes": 348728,
       "repos": 2,
-      "share": 1.06
+      "share": 1.32
     },
     {
       "name": "JavaScript",
       "bytes": 156248,
       "repos": 4,
-      "share": 1
+      "share": 1.25
+    },
+    {
+      "name": "Shell",
+      "bytes": 42050,
+      "repos": 12,
+      "share": 1.12
     }
   ],
-  "generated": "2026-12-28T01:19:34.443Z"
+  "generated": "2026-12-28T09:56:20.371Z"
 }
